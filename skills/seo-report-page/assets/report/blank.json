@@ -1,0 +1,61 @@
+{
+  "mode": "unavailable",
+  "site": {
+    "name": "Your website"
+  },
+  "title": "Search visibility",
+  "updatedAt": null,
+  "notice": "No live source is connected. Unknown measurements remain unavailable.",
+  "schedule": "No collector or schedule installed",
+  "visibility": {
+    "source": "Search visibility",
+    "timezone": "Unspecified",
+    "observedAt": null,
+    "periods": {
+      "daily": null,
+      "weekly": null,
+      "monthly": null
+    }
+  },
+  "performance": {
+    "before": {
+      "mobileScore": null,
+      "lcpSeconds": null,
+      "recordedAt": null
+    },
+    "after": {
+      "mobileScore": null,
+      "lcpSeconds": null,
+      "recordedAt": null
+    },
+    "field": "Unavailable. A lab result is not field Core Web Vitals."
+  },
+  "ai": {
+    "planned": null,
+    "attempted": null,
+    "eligibleCompleted": null,
+    "citedAnswers": null,
+    "conditions": "No dated observation panel yet."
+  },
+  "actions": [
+    {
+      "title": "Add approved source evidence",
+      "state": "Waiting for real data",
+      "tone": "unknown",
+      "detail": "This is an empty reporting template, not an audit result. No search, AI or business values are invented.",
+      "next": "Owner supplies approved aggregate evidence; prepare a dated report before any publishing."
+    }
+  ],
+  "checklist": [],
+  "evidence": [
+    {
+      "title": "Sources and scope",
+      "detail": "No sources have been connected or audited. Add actual source dates, coverage, units and limitations.",
+      "sources": []
+    }
+  ],
+  "changes": [],
+  "limitations": [
+    "This static template does not connect accounts, run audits, collect data or provide production authentication."
+  ]
+}

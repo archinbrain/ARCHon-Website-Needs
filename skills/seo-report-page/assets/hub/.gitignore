@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env*
+*.key
+*service-account*.json
+exports/
+.skill-backups/

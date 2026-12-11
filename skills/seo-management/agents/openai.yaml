@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO and GEO Management"
+  short_description: "Coordinate evidence-based SEO and GEO improvements"
+  default_prompt: "Use $seo-management to audit a website and prioritize the next verifiable improvements."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "GEO Visibility"
+  short_description: "Measure AI discovery and citations with clear evidence"
+  default_prompt: "Use $geo-visibility to assess AI discovery and separate eligibility from observed citations."

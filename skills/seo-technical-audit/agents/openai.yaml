@@ -1,0 +1,4 @@
+interface:
+  display_name: "Technical SEO Audit"
+  short_description: "Diagnose crawl, index, speed and schema problems"
+  default_prompt: "Use $seo-technical-audit to diagnose this public page with source and engine evidence."

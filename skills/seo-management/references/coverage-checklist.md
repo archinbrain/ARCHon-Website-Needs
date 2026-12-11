@@ -1,0 +1,35 @@
+# SEO/GEO coverage checklist
+
+Use this when the owner requests a broad coverage inventory or wants to check that a scoped review considered relevant workstreams. Select only applicable items; topic coverage does not mean every task is complete or create a website backlog. It gives no ranking or revenue guarantee. Read the routed specialist/reference for execution detail.
+
+## Search demand and page content
+
+- **Queries and competition** — keyword themes, long-tail questions, intent, SERP/result types, comparable competitors, low-competition opportunities and keyword/content gaps. Route to `seo-content-strategy`. Evidence: dated exact queries, market/language/context, observed result types, current URLs and limitations; estimates and hypotheses stay labeled. Treat a low difficulty score as a tool estimate, not proof of attainable demand or ranking.
+- **On-page experience** — title/description, headings, image usefulness and accessibility, internal linking, truthful eligible structured data, and CTR opportunities. Route content decisions to `seo-content-strategy`; crawl/render/schema checks to `seo-technical-audit`; CTR measurement to the outcome/reporting contract. Evidence: actual page/source and matched query/page data when available. A snippet or CTR change alone does not prove cause.
+- **Content lifecycle** — research, briefs, writing, optimization and refresh decisions. Route to `seo-content-strategy` and its content playbook. Evidence: reader task, source-backed claims, existing-page assessment, proof gaps, owner and useful action. Preserve accurate useful material; refresh only against a known baseline or specific need.
+
+## Technical discovery and performance
+
+- **Crawl and index** — intended URL inventory, HTTPS/host behavior, robots, XML sitemap, canonical, redirects, rendering, logs where authorized, and performance. Route to `seo-technical-audit`. Evidence: representative URL/template scope, source and rendered behavior, status/redirects, engine/property observations, timestamps and authorized logs; distinguish unknown, excluded and defective states.
+- **Completion** — reproduce the relevant issue, explain affected URLs and intended behavior, identify owner/action and observable acceptance. For authorized changes, validate a representative candidate and post-change behavior through the existing release workflow. A crawl sample is not a full-site audit; tool warnings alone are not defects.
+
+## Reputation and conditional page types
+
+- **Links, PR and journalist requests** — assess relevant guest contributions, resource pages, broken references, unlinked mentions and useful linkable assets; route to `seo-content-strategy` reputation guidance. Evidence: relevant source, context, factual fit and expected user value. HARO or any named service is an optional channel whose current availability must be checked. Prepare drafts only when requested; no automatic outreach, paid tools or link manipulation.
+- **Conditional business/page modules** — SaaS, programmatic, comparison, alternatives, integrations, features and tools pages apply only when the real offer, audience task, verified product facts and maintenance capacity support them. Route to the matching content-playbook module. Evidence: unique user value, accurate version/date/scope, truthful proof and representative edge cases before any scaling. Do not create pages to complete this checklist.
+
+## GEO, market and business outcomes
+
+- **AI visibility by platform** — assess each requested surface separately using `geo-visibility` and its surface playbook. Evidence: current platform/property coverage or a fixed prompt protocol with date, market, language, model/product if visible, completed/failed/unrun counts, answer accuracy and cited URLs. Eligibility, mentions, citations, referral and qualified outcomes remain distinct; no platform-wide inference from a small panel.
+- **International** — consider only real market/language equivalents; route URL, hreflang and crawl questions to the technical playbook and localized content to content strategy. Evidence: actual locale pages, reciprocal/canonical relationships and translation/business review; never infer a location from query wording.
+- **Analytics, conversion and revenue** — use the [outcome/reporting contract](outcome-reporting-contract.md). Evidence: source/property, complete comparable dates, filters, timezone, coverage, attribution limits and accepted business-stage records. Keep impressions, clicks, CTR, accepted actions, qualified outcomes and revenue separate; unknown is not zero and association is not causation.
+
+## Optional operations and diagnosis
+
+- **Tool adapters and automation** — Ahrefs, Semrush, Screaming Frog, Surfer or alternatives are optional implementations, not separate SEO disciplines or required subscriptions. Reuse authorized sources and check existing properties, collectors and jobs first; use the smallest supported scope, protected credentials, bounded retries and reconciled receipts. Scripts, audit workflows and schema generation need dry-run output and representative verification; link automation must not create unsolicited outreach or link schemes. Tool availability is not permission to buy, install, submit, contact or activate anything. Confirm the first real run before calling an automated workflow complete.
+- **Manual actions, spam and algorithm changes** — route current platform-specific diagnosis to the relevant specialist and verify changing facts against current primary sources. Preserve exact notice/report, affected scope, dates, source changes and contrary evidence. Separate a documented manual action from an unexplained traffic/ranking change; investigate spam-policy exposure and technical/content changes without claiming an algorithm cause absent evidence.
+- **Experiments and growth** — propose a bounded, user-value hypothesis with baseline, control/comparison where feasible, implementation boundary, measurement window, success/failure criteria and stop condition. Consolidate duplicate SEO Wins, content optimization and schema topics into their existing modules. Prefer evidence-led improvements and sustained customer value over ranking hacks. Organic traffic, conversion optimization and revenue need separate outcome evidence before scaling. Website acquisition is conditional due diligence on verified ownership, traffic, liabilities and economics; it does not authorize a purchase. Growth is an observed business outcome, not a checklist score or guaranteed result.
+
+## Review closure
+
+Mark each applicable item **covered**, **not applicable** with a reason, or **unavailable** with the missing evidence/access. Record scope, sources, dates, confidence, owner, next action and observable done condition for actionable findings. Close only when the requested scope has been reviewed and its acceptance evidence exists; explicitly retain gaps and limits. Taxonomy coverage is not proof that all SEO work is done, not a new website backlog, and not a promise of rankings, AI citations, traffic or revenue. No automatic outreach or paid tools are implied.

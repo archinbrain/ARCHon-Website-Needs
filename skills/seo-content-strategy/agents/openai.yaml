@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Content Strategy"
+  short_description: "Research buyer intent and create credible content"
+  default_prompt: "Use $seo-content-strategy to research buyer questions and improve the existing content plan."

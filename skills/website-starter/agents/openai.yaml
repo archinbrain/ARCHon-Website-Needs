@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website Starter"
+  short_description: "Build complete websites with tested essentials"
+  default_prompt: "Use $website-starter to plan and build this website, assess the completeness checklist, and verify the actual candidate."

@@ -1,0 +1,24 @@
+name: Send reports to their websites
+on:
+  push:
+    branches: [main]
+    paths: ["reports/**"]
+  workflow_run:
+    workflows: ["Daily search and AI tracking"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: publish
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.13" }
+      - run: python tracker/publish.py

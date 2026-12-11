@@ -1,0 +1,136 @@
+{
+  "mode": "demo",
+  "site": {
+    "name": "Example website"
+  },
+  "title": "Search visibility",
+  "updatedAt": null,
+  "notice": "Fictional fixture for testing the layout and calculations. Not real website performance.",
+  "schedule": "No collector or schedule installed",
+  "visibility": {
+    "source": "Synthetic search fixture",
+    "timezone": "UTC",
+    "observedAt": "2024-04-03T12:00:00Z",
+    "periods": {
+      "daily": {
+        "previous": {
+          "start": "2024-04-01",
+          "end": "2024-04-01",
+          "days": [
+            "2024-04-01"
+          ],
+          "metrics": {
+            "clicks": 2,
+            "impressions": 40,
+            "position": 12
+          }
+        },
+        "current": {
+          "start": "2024-04-02",
+          "end": "2024-04-02",
+          "days": [
+            "2024-04-02"
+          ],
+          "metrics": {
+            "clicks": 5,
+            "impressions": 60,
+            "position": 9
+          }
+        }
+      },
+      "weekly": null,
+      "monthly": null
+    }
+  },
+  "performance": {
+    "before": {
+      "mobileScore": 80,
+      "lcpSeconds": 3.8,
+      "recordedAt": "2024-04-01"
+    },
+    "after": {
+      "mobileScore": 92,
+      "lcpSeconds": 2.2,
+      "recordedAt": "2024-04-02"
+    },
+    "field": "Unavailable. A lab result is not field Core Web Vitals."
+  },
+  "ai": {
+    "planned": 6,
+    "attempted": 4,
+    "eligibleCompleted": 3,
+    "citedAnswers": 1,
+    "conditions": "Synthetic panel only: one failed attempt and two unrun prompts remain visible in the declared totals."
+  },
+  "actions": [
+    {
+      "title": "Example payload change",
+      "state": "Synthetic: 1.0 MB to 400 KB",
+      "tone": "good",
+      "detail": "Fictional 60% payload reduction for this component only; not proof of billed savings or search visibility.",
+      "next": "Use actual verified component evidence before replacing this example."
+    },
+    {
+      "title": "Provider billing",
+      "state": "Unavailable in this fixture",
+      "tone": "warn",
+      "detail": "No billed before/after source coverage. Missing values must not become zero.",
+      "next": "Wait for comparable complete provider windows; no automatic schedule is installed."
+    },
+    {
+      "title": "Access dependency",
+      "state": "Example blocked item",
+      "tone": "bad",
+      "detail": "Synthetic example of a real dependency that requires owner resolution.",
+      "next": "Name the resolver and observable completion condition."
+    }
+  ],
+  "checklist": [
+    {
+      "id": "EXAMPLE-1",
+      "status": "Done",
+      "area": "Synthetic audit",
+      "title": "Done example",
+      "evidence": "Explicitly fictional UI fixture, not a website finding.",
+      "next": "Replace with actual reviewed evidence.",
+      "owner": "Website owner and reviewer",
+      "doneWhen": "The stated real-world acceptance evidence exists."
+    },
+    {
+      "id": "EXAMPLE-2",
+      "status": "Pending",
+      "area": "Synthetic audit",
+      "title": "Pending example",
+      "evidence": "Explicitly fictional UI fixture, not a website finding.",
+      "next": "Replace with actual reviewed evidence.",
+      "owner": "Website owner and reviewer",
+      "doneWhen": "The stated real-world acceptance evidence exists."
+    },
+    {
+      "id": "EXAMPLE-3",
+      "status": "Blocked",
+      "area": "Synthetic audit",
+      "title": "Blocked example",
+      "evidence": "Explicitly fictional UI fixture, not a website finding.",
+      "next": "Replace with actual reviewed evidence.",
+      "owner": "Website owner and reviewer",
+      "doneWhen": "The stated real-world acceptance evidence exists."
+    }
+  ],
+  "evidence": [
+    {
+      "title": "Sources and scope",
+      "detail": "No sources have been connected or audited. Add actual source dates, coverage, units and limitations.",
+      "sources": []
+    }
+  ],
+  "changes": [
+    {
+      "title": "Synthetic comparison example",
+      "detail": "Only demonstrates rendering, filters and calculation behavior."
+    }
+  ],
+  "limitations": [
+    "This static template does not connect accounts, run audits, collect data or provide production authentication."
+  ]
+}
