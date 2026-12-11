@@ -1,6 +1,6 @@
 ---
 name: website-starter
-description: Plan and build a new website or substantial site revision with a purpose-based completeness checklist for user journeys, responsive UI, SEO basics, loading states, privacy and verified delivery. Use for website starter requests, where the scope extends beyond an isolated cosmetic or backend change.
+description: Plan and build a new website or substantial site revision with a purpose-based completeness checklist for user journeys, responsive UI, SEO basics, loading states, visitor drop-off, privacy and verified delivery. Use for website starter requests, where the scope extends beyond an isolated cosmetic or backend change.
 ---
 
 # Website Starter
@@ -33,6 +33,12 @@ When the owner asks what SEO, GEO or a change means, use [the plain explanation]
 
 Offer a **search report page** on the finished site, such as `/seogeoreport`: private, behind the site's own team sign-in, and out of search and the sitemap. Build it only when the owner wants it. Use `seo-report-page` if it is available. Show real, dated numbers; anything not checked says "Not measured yet".
 
+## Seal the leaks before asking for more visitors
+
+When the site wants people to buy, book, sign up or message, read [the 7 leak rules](references/leak-rules.md) while planning the first screen, menu, key facts and checkout. Getting found does not help if visitors leave at the next step. For a site with no such goal, mark them **Not needed**.
+
+Walk the goal as a new visitor on the finished candidate, phone first, and report each leak as Pass, Fix, Not checked or Not needed. A goal that cannot be finished, or a cost or term that misleads, blocks release. Use `website-leak-check` for a full visitor-path review, or to repair where an existing site loses visitors. Never use a made-up conversion number or promise more sales.
+
 ## Make waits clear and simplify the interface
 
 Provide visible loading feedback whenever a meaningful wait can leave the user unsure whether an action started. Place it where the work is happening. A submitting form can change its button to “Sending…” and a loading results panel can reserve space for its content. Keep fast navigation immediate. Follow the [loading and UI checks](references/completeness-matrix.md#loading-and-ui-checks) to handle slow requests, errors and retries.
@@ -47,6 +53,7 @@ Keep the main task, primary action, and useful status easy to spot. Shorten repe
 - `website-ui-review`: post-implementation UI/copy and conditional finish-pass checks.
 - `secure-account-authentication`: when the journey includes sign-in, recovery, sessions or role-based access.
 - `website-launch-review`: privacy, tracking, embeds, commercial claims and rights review when a pre-launch review is requested or is part of the agreed release plan.
+- `website-leak-check`: where visitors leave before the goal, and which repair comes first.
 - SEO specialists: for search work beyond the 20 rules, such as buyer research, an indexing problem or AI visibility; do not assume paid accounts or analytics access.
 
 These are optional routing targets, not installation requirements. If a skill is unavailable, use the bundled matrix and available tools, state the gap, and perform the applicable checks directly. Do not duplicate specialist checklists into project rules or load every skill by default.
@@ -69,6 +76,6 @@ Known secret exposure, unsafe production test configuration or another unresolve
 
 ## Deliver evidence, not a prediction
 
-Return the working preview/source location, the important completeness decisions, a concise checks table containing environment/build, action, actual result and evidence, and, for a public site, the result of each of the 20 SEO rules. Include desktop/mobile screenshots when capture is available and safe; state when capture, runtime or a device was unavailable.
+Return the working preview/source location, the important completeness decisions, a concise checks table containing environment/build, action, actual result and evidence, and, for a public site, the result of each of the 20 SEO rules and, where the site has a goal, the 7 leak rules. Include desktop/mobile screenshots when capture is available and safe; state when capture, runtime or a device was unavailable.
 
 Separate verified passes, defects, unresolved owner inputs and untested checks. Recheck affected behavior after fixes. Do not say "it should work now" or "ready for production" on the strength of source inspection, generated mockups or a successful build alone. Stop when the agreed acceptance conditions are met or a specific remaining dependency is identified. Preserve project continuity without including unrelated records or secrets.

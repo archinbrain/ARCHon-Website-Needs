@@ -7,6 +7,7 @@ Skills for Claude Code and Codex that help you build a complete website, and hel
 | Skill | What it does |
 |---|---|
 | [website-starter](skills/website-starter/README.md) | Plans, builds and tests a complete website |
+| [website-leak-check](skills/website-leak-check/SKILL.md) | Finds where visitors leave before they buy, book or message |
 | [seo-management](skills/seo-management/SKILL.md) | Leads a full SEO and AI search review |
 | [seo-technical-audit](skills/seo-technical-audit/SKILL.md) | Finds problems that stop search engines from reading a site |
 | [seo-content-strategy](skills/seo-content-strategy/SKILL.md) | Finds what buyers ask and plans pages that answer it |
@@ -21,7 +22,7 @@ Good places to start:
 
 ## Install
 
-Copy the folders inside `skills/` into your skills folder, then start a new chat. Use all six together, or only the starter. If you already have a folder with the same name, keep a copy of it first.
+Copy the folders inside `skills/` into your skills folder, then start a new chat. Use all seven together, or only the starter. If you already have a folder with the same name, keep a copy of it first.
 
 | App | Mac or Linux | Windows |
 |---|---|---|
@@ -33,6 +34,7 @@ The report page needs Python 3.13. The other skills are instructions only, plus 
 ## Use
 
 - "Use website-starter to build a website for my business."
+- "Use website-leak-check to find why visitors do not buy."
 - "Use seo-management to check how people find my website."
 - "Use seo-report-page to make a report for my website."
 

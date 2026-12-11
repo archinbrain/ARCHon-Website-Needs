@@ -7,6 +7,7 @@ A skill for Claude Code and Codex. It helps the AI plan, build and test a comple
 - **Plan:** who the site is for, its pages, and what visitors should do.
 - **Completeness:** menu, footer, forms, themes, privacy, loading messages, errors and mobile.
 - **SEO:** [20 rules](references/seo-rules.md) that help Google and other search engines read the site.
+- **Keeping visitors:** [7 leak rules](references/leak-rules.md) that find where people leave before they buy, book or message.
 - **Explaining:** [SEO and GEO in simple words](references/explain-seo-and-geo.md), for the site owner.
 - **Reporting:** an optional private page, such as `/seogeoreport`, that shows how people find the site.
 - **Testing:** real clicks on phone and desktop sizes, with proof, before anything is called done.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website Leak Check"
+  short_description: "Find where visitors leave before they buy"
+  default_prompt: "Use $website-leak-check to walk this website as a new visitor, find where people leave before the goal, and rank the repairs."
