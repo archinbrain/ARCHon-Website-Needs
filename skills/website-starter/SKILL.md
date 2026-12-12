@@ -39,6 +39,10 @@ When the site wants people to buy, book, sign up or message, read [the 7 leak ru
 
 Walk the goal as a new visitor on the finished candidate, phone first, and report each leak as Pass, Fix, Not checked or Not needed. A goal that cannot be finished, or a cost or term that misleads, blocks release. Use `website-leak-check` for a full visitor-path review, or to repair where an existing site loses visitors. Never use a made-up conversion number or promise more sales.
 
+## Run the launch check before going live
+
+Before a public site goes live, run [the launch check](references/launch-check.md): one list of 20 items that new sites most often forget, from privacy and terms pages to secret keys, favicon, a helpful 404 page, form checks on the server and spam protection. Mark each Pass, Fix, Not checked or Not needed, and name the file or element behind each Fix. Repair them one at a time and recheck each. Items only the live site can prove are checked there right after release. Ask the owner before a fix that changes the look, visible wording, prices, policies or the main action. A secret key in browser code blocks release.
+
 ## Make waits clear and simplify the interface
 
 Provide visible loading feedback whenever a meaningful wait can leave the user unsure whether an action started. Place it where the work is happening. A submitting form can change its button to “Sending…” and a loading results panel can reserve space for its content. Keep fast navigation immediate. Follow the [loading and UI checks](references/completeness-matrix.md#loading-and-ui-checks) to handle slow requests, errors and retries.
@@ -76,6 +80,6 @@ Known secret exposure, unsafe production test configuration or another unresolve
 
 ## Deliver evidence, not a prediction
 
-Return the working preview/source location, the important completeness decisions, a concise checks table containing environment/build, action, actual result and evidence, and, for a public site, the result of each of the 20 SEO rules and, where the site has a goal, the 7 leak rules. Include desktop/mobile screenshots when capture is available and safe; state when capture, runtime or a device was unavailable.
+Return the working preview/source location, the important completeness decisions, a concise checks table containing environment/build, action, actual result and evidence, and, for a public site, the result of each of the 20 SEO rules, the launch check and, where the site has a goal, the 7 leak rules. Include desktop/mobile screenshots when capture is available and safe; state when capture, runtime or a device was unavailable.
 
 Separate verified passes, defects, unresolved owner inputs and untested checks. Recheck affected behavior after fixes. Do not say "it should work now" or "ready for production" on the strength of source inspection, generated mockups or a successful build alone. Stop when the agreed acceptance conditions are met or a specific remaining dependency is identified. Preserve project continuity without including unrelated records or secrets.

@@ -18,6 +18,7 @@ Good places to start:
 
 - [SEO and GEO in simple words](skills/website-starter/references/explain-seo-and-geo.md)
 - [The 20 SEO rules](skills/seo-technical-audit/references/seo-rules.md)
+- [Launch check before going live](skills/website-starter/references/launch-check.md)
 - [Put a private report at /seogeoreport on your website](skills/seo-report-page/references/report-on-the-website.md)
 
 ## Install
